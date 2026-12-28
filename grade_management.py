@@ -37,4 +37,4 @@ for student in range(1, number_of_students + 1):
 average = total / number_of_students
 
 print("Total marks:", total)
-print("Average marks:", average)
+print("Average marks:", average) .
